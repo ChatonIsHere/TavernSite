@@ -23,8 +23,8 @@ export function TavernBar({current, logo}: {current: TavernSite; logo: string}) 
                 </a>
                 <nav aria-label="Modding Tavern sites">
                     <ul className="tm-links">
-                        <li><a href={`${DOCS}/`} aria-current={here('docs')}>Guides</a></li>
                         <li><a href={`${MODS}/`} aria-current={here('mods')}>Mods</a></li>
+                        <li><a href={`${DOCS}/`} aria-current={here('docs')}>Documentation</a></li>
                         <li className="tm-push"><a href={DISCORD}>Discord</a></li>
                         <li><a href={GITHUB}>GitHub</a></li>
                     </ul>
@@ -40,7 +40,15 @@ export function TavernFooter() {
             <div className="tm-footer__inner">
                 <div className="tm-footer__cols">
                     <section>
-                        <h2>Guides</h2>
+                        <h2>Mods</h2>
+                        <ul>
+                            <li><a href={`${MODS}/`}>Browse mods</a></li>
+                            <li><a href={`${MODS}/#modlist`}>Server modlist</a></li>
+                            <li><a href={`${MODS}/#my-mods`}>Add your mod</a></li>
+                        </ul>
+                    </section>
+                    <section>
+                        <h2>Documentation</h2>
                         <ul>
                             <li><a href={`${DOCS}/play/welcome`}>Play</a></li>
                             <li><a href={`${DOCS}/host/before-you-host`}>Host a server</a></li>
@@ -48,14 +56,6 @@ export function TavernFooter() {
                             <li><a href={`${DOCS}/mod/tavernlib-api/overview`}>TavernLib API</a></li>
                             <li><a href={`${DOCS}/mod/game-api/overview`}>Game API</a></li>
                             <li><a href={`${DOCS}/help/getting-help`}>Help</a></li>
-                        </ul>
-                    </section>
-                    <section>
-                        <h2>Mods</h2>
-                        <ul>
-                            <li><a href={`${MODS}/`}>Browse mods</a></li>
-                            <li><a href={`${MODS}/#modlist`}>Server modlist</a></li>
-                            <li><a href={`${MODS}/#my-mods`}>Add your mod</a></li>
                         </ul>
                     </section>
                     <section>
@@ -77,7 +77,7 @@ export function TavernFooter() {
                 </div>
                 <p className="tm-footer__legal">
                     The Modding Tavern is a fan project, not made by or affiliated with Alta.
-                    {' '}Privacy: <a href={`${DOCS}/help/privacy`}>guides and Discord bot</a>, <a href={`${MODS}/privacy`}>mod site</a>.
+                    {' '}Privacy: <a href={`${DOCS}/help/privacy`}>documentation and Discord bot</a>, <a href={`${MODS}/privacy`}>mod site</a>.
                     {' '}Icon: <a href="https://www.flaticon.com/free-icons/scroll">Scroll icons created by Magnific - Flaticon</a>.
                 </p>
             </div>
