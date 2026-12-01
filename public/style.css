@@ -16,6 +16,9 @@
 
 body {
     margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     background: var(--background);
     color: var(--foreground);
     font: 1.0625rem/1.6 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
@@ -29,16 +32,8 @@ h3 { font-size: 1.3rem; margin: 0 0 0.4rem; }
 a { color: var(--primary); text-underline-offset: 3px; }
 a:focus-visible, .button:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
 
-.bar {
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem;
-    padding: 0.6rem clamp(1rem, 4vw, 2rem); background: var(--card); border-bottom: 1px solid var(--border);
-}
-.brand { display: inline-flex; align-items: center; gap: 0.6rem; font: bold 1.15rem Georgia, serif; text-decoration: none; }
-.bar nav { display: flex; gap: 1.25rem; }
-.bar nav a { color: var(--muted-foreground); text-decoration: none; }
-.bar nav a:hover { color: var(--foreground); text-decoration: underline; }
 
-main, footer { max-width: 60rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem); }
+main { width: 100%; max-width: 60rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem) 4rem; }
 
 .hero { padding: clamp(2.5rem, 8vw, 5rem) 0 1rem; }
 .lead { font-size: 1.25rem; max-width: 42rem; margin: 0 0 1.75rem; }
@@ -66,7 +61,5 @@ main, footer { max-width: 60rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2re
 .faq dt { font-weight: 700; margin-top: 1.25rem; }
 .faq dd { margin: 0.25rem 0 0; max-width: 44rem; }
 
-footer { margin-top: 4rem; padding-top: 1.5rem; padding-bottom: 3rem; border-top: 1px solid var(--border); color: var(--muted-foreground); font-size: 0.95rem; }
-footer p { margin: 0 0 0.5rem; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
