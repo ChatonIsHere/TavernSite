@@ -1,15 +1,20 @@
-// Cloudflare: serves public/ at townshiptale.dev. Deploy with `npx wrangler deploy`.
-// Requests for the site's own files never run the Worker; anything else runs worker.js, which sends it to the guides.
+// Cloudflare: serves public/ at townshiptale.dev, and www.townshiptale.dev redirects to it. Deploy with
+// `npx wrangler deploy`. Every request runs worker.js, which serves the site's files and redirects the rest.
 {
     "name": "townshiptale-site",
     "main": "worker.js",
     "compatibility_date": "2026-11-20",
     "assets": {
         "directory": "./public",
+        "binding": "ASSETS",
         "html_handling": "auto-trailing-slash",
-        "not_found_handling": "none"
+        "not_found_handling": "none",
+        "run_worker_first": true
     },
-    "routes": [{ "pattern": "townshiptale.dev", "custom_domain": true }],
+    "routes": [
+        { "pattern": "townshiptale.dev", "custom_domain": true },
+        { "pattern": "www.townshiptale.dev", "custom_domain": true }
+    ],
     "workers_dev": false,
     "observability": { "enabled": false }
 }

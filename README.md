@@ -20,7 +20,7 @@ The other addresses:
 npx wrangler deploy
 ```
 
-It goes to whichever Cloudflare account `wrangler login` signed in to, which has to be the one holding the
-`townshiptale.dev` zone.
+It has to go to the Cloudflare account holding the `townshiptale.dev` zone. If your login can see more than one
+account, say which: `CLOUDFLARE_ACCOUNT_ID=<id> npx wrangler deploy`.
 
 To look at it locally: `npx wrangler dev`, then open http://localhost:8787.
