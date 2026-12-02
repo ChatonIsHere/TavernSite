@@ -43,8 +43,8 @@ export function TavernFooter() {
                         <h2>Mods</h2>
                         <ul>
                             <li><a href={`${MODS}/`}>Browse mods</a></li>
-                            <li><a href={`${MODS}/#modlist`}>Server modlist</a></li>
-                            <li><a href={`${MODS}/#my-mods`}>Add your mod</a></li>
+                            <li><a href={`${MODS}/modlist`}>Server modlist</a></li>
+                            <li><a href={`${MODS}/my-mods`}>Add your mod</a></li>
                         </ul>
                     </section>
                     <section>
